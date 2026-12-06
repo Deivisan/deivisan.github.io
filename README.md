@@ -1,15 +1,17 @@
 # 🏠 Hub Central — Deivison Santana
 
+> ⚠️ **Hub antigo (parado em jul/2026). O hub atual é [deivi.tech](https://deivi.tech)** — é lá que estão os sites e o currículo atualizados. Este hub segue no ar só como arquivo.
+
 ## 🚀 Visão Geral
 
-Hub central do ecossistema digital de **Deivison Santana** — Desenvolvedor Full Stack & Fundador da DeiviTech.
+Hub central antigo do ecossistema digital de **Deivison Santana** — Desenvolvedor Full Stack & Fundador da DeiviTech.
 
 Este site é a **vitrine que conecta todos os meus outros sites e projetos** no GitHub Pages. Aqui você encontra:
 
 - 🗺️ **Meu perfil completo** como desenvolvedor e técnico em T.I.
 - 🌐 **Todos os meus sites** (GitHub Pages) em um só lugar
 - ⚡ **Projetos em destaque** com links para os repositórios
-- 📂 **Lista completa** dos 26 repositórios públicos
+- 📂 **Repositórios**: 80 no GitHub, 16 públicos (medido em 05/12/2026)
 - 🔗 **Contato direto** para todas as redes e canais
 
 ## 🗺️ Sites Conectados (Hub)
@@ -32,7 +34,6 @@ Este site é a **vitrine que conecta todos os meus outros sites e projetos** no 
 
 - **Design Responsivo**: Interface adaptável a todos os dispositivos
 - **Vitrine Organizada**: Cards por categoria (Serviços, Freelance, Social, E-commerce, Acadêmico, etc.)
-- **Lista Completa de Repos**: Todos os 26 repositórios visíveis e linkados
 - **Performance Otimizada**: Carregamento rápido e experiência fluida
 
 ## 🛠️ Tecnologias
