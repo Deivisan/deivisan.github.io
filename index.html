@@ -15,10 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>"
-    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   </head>
   <body>
     <header class="header">
@@ -35,6 +32,11 @@
     </header>
 
     <!-- ════════════════ HERO ════════════════ -->
+    <div style="background:#07070c;border-bottom:2px solid #00ff88;color:#e6e6e6;text-align:center;padding:12px 16px;font-size:1rem;">
+      ⚠️ Este é o hub antigo (parado em jul/2026). O hub atual é
+      <a href="https://deivi.tech" style="color:#00ff88;font-weight:700;">deivi.tech</a>
+      — é lá que estão os sites e o currículo atualizados.
+    </div>
     <section class="hero hero-alt" id="inicio">
       <div class="container">
         <div class="hero-content">
@@ -58,7 +60,7 @@
         <h2 class="section-title">🚀 Sobre Mim</h2>
         <div class="about-content">
           <p class="about-text">
-            Entusiasta de tecnologia com vivência desde 2010, migrei da infraestrutura de TI para o desenvolvimento web completo. Fundador da DeiviTech, focado em democratizar o acesso à tecnologia através de projetos práticos e soluções criativas. Utilizo inteligência artificial para acelerar a criação de soluções — do frontend ao backend, da automação à containerização.
+            Entusiasta de tecnologia, migrei da infraestrutura de TI para o desenvolvimento web completo. Fundador da DeiviTech, focado em democratizar o acesso à tecnologia através de projetos práticos e soluções criativas. Utilizo inteligência artificial para acelerar a criação de soluções — do frontend ao backend, da automação à containerização.
           </p>
           <div class="mission-card">
             <h3>🎯 DeiviTech</h3>
@@ -72,8 +74,8 @@
               <span class="stat-label">Sites Publicados</span>
             </div>
             <div class="stat-card">
-              <span class="stat-number">26</span>
-              <span class="stat-label">Repositórios</span>
+              <span class="stat-number">80</span>
+              <span class="stat-label">Repositórios (16 públicos)</span>
             </div>
             <div class="stat-card">
               <span class="stat-number">∞</span>
@@ -150,7 +152,7 @@
           <a href="https://deivisan.github.io/SELECOES-MIDU/" class="page-card" target="_blank">
             <div class="page-icon">🎯</div>
             <h3>Midu Group Seleções</h3>
-            <p>Consultoria em RH e recrutamento especializado — 500+ vagas preenchidas, 200+ empresas parceiras na Bahia.</p>
+            <p>Consultoria em RH e recrutamento especializado na Bahia.</p>
             <span class="page-tag">RH</span>
           </a>
 
@@ -189,50 +191,36 @@
         <div class="projects-grid reveal">
 
           <div class="project-card">
-            <h3>🧠 Banco-Api</h3>
-            <p>Core central DevSan AGI — APIs, MCPs, configs e templates para reconstrução instantânea de ambiente de desenvolvimento. O cérebro da operação.</p>
+            <h3>🤖 OpenBot Android Server</h3>
+            <p>Host do OpenBot em modo servidor headless no Android (Bun + WebRTC, sem renderer), com painel no KernelSU Next e imagem Docker/Podman.</p>
             <div class="tech-tags">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Bun</span>
               <span class="tech-tag">Shell</span>
-              <span class="tech-tag">DevOps</span>
+              <span class="tech-tag">WebRTC</span>
+              <span class="tech-tag">Docker</span>
             </div>
-            <a href="https://github.com/Deivisan/Banco-Api" class="btn btn-primary btn-small" target="_blank">📂 Ver Código</a>
+            <a href="https://github.com/Deivisan/openbot-android-server" class="btn btn-primary btn-small" target="_blank">📂 Ver Código</a>
           </div>
 
           <div class="project-card">
-            <h3>🦞 DeiviCel — DriveDroid</h3>
-            <p>AGI de bolso: Arch Linux em 32GB via celular. USB HID Keyboard, OpenCode, MCPs (tavily/exa/firecrawl/github), ADB e automação. Meu workspace portátil.</p>
+            <h3>📱 EVONIX-Kernel</h3>
+            <p>Kernel customizado para o POCO X7 Pro (rodin) — builds, releases e documentação do kernel Evonix.</p>
             <div class="tech-tags">
-              <span class="tech-tag">Arch Linux</span>
-              <span class="tech-tag">Shell</span>
-              <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">DriveDroid</span>
+              <span class="tech-tag">Linux Kernel</span>
+              <span class="tech-tag">Android</span>
+              <span class="tech-tag">C</span>
             </div>
-            <a href="https://github.com/Deivisan/DeiviCel" class="btn btn-primary btn-small" target="_blank">📂 Ver Código</a>
+            <a href="https://github.com/Deivisan/EVONIX-Kernel" class="btn btn-primary btn-small" target="_blank">📂 Ver Código</a>
           </div>
 
           <div class="project-card">
-            <h3>🎮 DeiviGame</h3>
-            <p>Simulador autobiográfico interativo — uma jornada gamificada pela minha trajetória profissional. Narrativa + mecânicas de jogo + propósito.</p>
+            <h3>⚡ Zayro Docs</h3>
+            <p>Documentação do Zayro — MVP simplificado de alcance nacional.</p>
             <div class="tech-tags">
-              <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Shell</span>
-              <span class="tech-tag">Game Dev</span>
-            </div>
-            <a href="https://github.com/Deivisan/DeiviGame" class="btn btn-primary btn-small" target="_blank">📂 Ver Código</a>
-          </div>
-
-          <div class="project-card">
-            <h3>🛠️ DeiviTech Monte-Seu-Notebook</h3>
-            <p>Configurador interativo de notebooks com calculadora em tempo real. Demonstra domínio de DOM, UX e lógica de precificação dinâmica.</p>
-            <div class="tech-tags">
+              <span class="tech-tag">Documentação</span>
               <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">DOM Manipulation</span>
-              <span class="tech-tag">UX/UI</span>
             </div>
-            <a href="https://github.com/Deivisan/DeiviTech-Monte-Seu-Notebook" class="btn btn-primary btn-small" target="_blank">📂 Ver Código</a>
+            <a href="https://github.com/Deivisan/zayro-client-docs" class="btn btn-primary btn-small" target="_blank">📂 Ver Código</a>
           </div>
 
         </div>
